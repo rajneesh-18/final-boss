@@ -1,0 +1,17 @@
+{
+	"permissions": {
+		"allow": [
+			"fetch_url",
+			"apply_patch",
+			"execute(python3 -m:*)",
+			"execute(python3 -:*)",
+			"execute(.venv/bin/pip install:*)",
+			"execute(.venv/bin/python -m:*)",
+			"execute(.venv/bin/python -:*)",
+			"execute(.venv/bin/python app.py:*)",
+			"execute(ps -p:*)",
+			"execute(cat agents.json:*)",
+			"execute(find .:*)"
+		]
+	}
+}

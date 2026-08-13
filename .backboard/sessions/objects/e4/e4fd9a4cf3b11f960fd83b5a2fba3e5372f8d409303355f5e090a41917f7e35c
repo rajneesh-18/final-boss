@@ -1,0 +1,29 @@
+{
+  "pro": {
+    "assistant_id": "382de5b2-c20c-4b4a-ad0c-0bb788e0ae17",
+    "name": "Debate Arena Pro",
+    "role_label": "Pro",
+    "model": {
+      "provider": "openai",
+      "name": "gpt-4o"
+    }
+  },
+  "con": {
+    "assistant_id": "4155abc7-40e4-4809-9ca3-3c01490f1c74",
+    "name": "Debate Arena Con",
+    "role_label": "Con",
+    "model": {
+      "provider": "anthropic",
+      "name": "claude-sonnet-4-20250514"
+    }
+  },
+  "judge": {
+    "assistant_id": "50abedc5-e97c-4f00-91b0-f05a245d73bf",
+    "name": "Debate Arena Judge",
+    "role_label": "Judge",
+    "model": {
+      "provider": "openai",
+      "name": "gpt-4o-mini"
+    }
+  }
+}
